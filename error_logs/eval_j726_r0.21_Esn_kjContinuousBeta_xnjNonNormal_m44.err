@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m44_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m44_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m44_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m44.log
+2026-03-27 19:20:36,453 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m44
+2026-03-27 19:20:36,509 - INFO - Number of biomarkers: 100
+2026-03-27 19:26:13,270 - INFO - Iteration 1000/10000, Acceptance Ratio: 20.80%, Log Likelihood: -443422.2454, 
+2026-03-27 19:31:19,996 - INFO - Iteration 2000/10000, Acceptance Ratio: 13.85%, Log Likelihood: -442375.1930, 
+2026-03-27 19:36:32,496 - INFO - Iteration 3000/10000, Acceptance Ratio: 9.90%, Log Likelihood: -442191.1217, 
+2026-03-27 19:41:56,647 - INFO - Iteration 4000/10000, Acceptance Ratio: 7.80%, Log Likelihood: -442132.7453, 
+2026-03-27 19:47:15,763 - INFO - Iteration 5000/10000, Acceptance Ratio: 6.40%, Log Likelihood: -442110.2618, 
+2026-03-27 19:52:28,457 - INFO - Iteration 6000/10000, Acceptance Ratio: 5.73%, Log Likelihood: -442013.2959, 
+2026-03-27 19:57:51,414 - INFO - Iteration 7000/10000, Acceptance Ratio: 4.99%, Log Likelihood: -441973.1332, 
+2026-03-27 20:03:14,475 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.51%, Log Likelihood: -441855.1691, 
+2026-03-27 20:08:22,253 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.16%, Log Likelihood: -441816.1917, 
+2026-03-27 20:13:20,869 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.80%, Log Likelihood: -441784.0921, 
+2026-03-27 20:13:31,053 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m44_results.json

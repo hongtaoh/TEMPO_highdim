@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m3_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m3_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m3_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m3.log
+2026-03-27 18:56:54,703 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m3
+2026-03-27 18:56:54,744 - INFO - Number of biomarkers: 100
+2026-03-27 19:01:53,751 - INFO - Iteration 1000/10000, Acceptance Ratio: 16.20%, Log Likelihood: -422519.8361, 
+2026-03-27 19:06:41,534 - INFO - Iteration 2000/10000, Acceptance Ratio: 10.90%, Log Likelihood: -421024.6406, 
+2026-03-27 19:11:36,334 - INFO - Iteration 3000/10000, Acceptance Ratio: 8.53%, Log Likelihood: -420447.8720, 
+2026-03-27 19:16:28,626 - INFO - Iteration 4000/10000, Acceptance Ratio: 6.97%, Log Likelihood: -420234.7099, 
+2026-03-27 19:21:25,688 - INFO - Iteration 5000/10000, Acceptance Ratio: 5.74%, Log Likelihood: -420195.8764, 
+2026-03-27 19:26:23,278 - INFO - Iteration 6000/10000, Acceptance Ratio: 4.90%, Log Likelihood: -420158.9410, 
+2026-03-27 19:30:49,953 - INFO - Iteration 7000/10000, Acceptance Ratio: 4.47%, Log Likelihood: -419841.0413, 
+2026-03-27 19:35:29,152 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.04%, Log Likelihood: -419797.9617, 
+2026-03-27 19:40:42,446 - INFO - Iteration 9000/10000, Acceptance Ratio: 3.86%, Log Likelihood: -419440.0778, 
+2026-03-27 19:45:34,914 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.56%, Log Likelihood: -418842.1589, 
+2026-03-27 19:45:40,416 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m3_results.json

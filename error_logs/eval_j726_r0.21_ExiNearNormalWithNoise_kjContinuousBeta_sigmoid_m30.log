@@ -1,0 +1,91 @@
+000 (6000159.277.000) 2026-03-27 18:55:11 Job submitted from host: <128.105.68.112:9618?addrs=128.105.68.112-9618+[2607-f388-2200-100-eaeb-d3ff-fea3-4202]-9618&alias=ap2001.chtc.wisc.edu&noUDP&sock=schedd_9001_840b>
+...
+040 (6000159.277.000) 2026-03-27 19:10:36 Started transferring input files
+	Transferring to host: <128.105.68.45:9618?addrs=128.105.68.45-9618+[2607-f388-2200-100-3680-dff-fe2e-87e0]-9618&alias=e2475.chtc.wisc.edu&noUDP&sock=slot1_42_3340648_799f_5791>
+...
+040 (6000159.277.000) 2026-03-27 19:10:36 Finished transferring input files
+...
+001 (6000159.277.000) 2026-03-27 19:10:36 Job executing on host: <128.105.68.45:9618?addrs=128.105.68.45-9618+[2607-f388-2200-100-3680-dff-fe2e-87e0]-9618&alias=e2475.chtc.wisc.edu&noUDP&sock=startd_12055_4e47>
+	SlotName: slot1_42@e2475.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2152819/scratch"
+	Cpus = 2
+	Disk = 8388608
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+006 (6000159.277.000) 2026-03-27 19:10:44 Image size of job updated: 952
+	1  -  MemoryUsage of job (MB)
+	952  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 19:15:45 Image size of job updated: 268872
+	263  -  MemoryUsage of job (MB)
+	268872  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 19:20:45 Image size of job updated: 268884
+	263  -  MemoryUsage of job (MB)
+	268884  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 19:25:45 Image size of job updated: 268904
+	263  -  MemoryUsage of job (MB)
+	268904  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 19:30:45 Image size of job updated: 269552
+	264  -  MemoryUsage of job (MB)
+	269552  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 19:35:45 Image size of job updated: 270784
+	265  -  MemoryUsage of job (MB)
+	270784  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 19:40:46 Image size of job updated: 272016
+	266  -  MemoryUsage of job (MB)
+	272016  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 19:45:48 Image size of job updated: 272668
+	267  -  MemoryUsage of job (MB)
+	272668  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 19:50:49 Image size of job updated: 273908
+	268  -  MemoryUsage of job (MB)
+	273908  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 19:55:49 Image size of job updated: 274564
+	269  -  MemoryUsage of job (MB)
+	274564  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 20:00:49 Image size of job updated: 275792
+	270  -  MemoryUsage of job (MB)
+	275792  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 20:05:49 Image size of job updated: 305936
+	299  -  MemoryUsage of job (MB)
+	305936  -  ResidentSetSize of job (KB)
+...
+006 (6000159.277.000) 2026-03-27 20:10:51 Image size of job updated: 341092
+	299  -  MemoryUsage of job (MB)
+	305940  -  ResidentSetSize of job (KB)
+...
+040 (6000159.277.000) 2026-03-27 20:30:17 Started transferring output files
+...
+040 (6000159.277.000) 2026-03-27 20:30:17 Finished transferring output files
+...
+005 (6000159.277.000) 2026-03-27 20:30:20 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 01:17:12, Sys 0 00:00:46  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 01:17:12, Sys 0 00:00:46  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	6766  -  Run Bytes Sent By Job
+	8627797  -  Run Bytes Received By Job
+	6766  -  Total Bytes Sent By Job
+	8627797  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       0.98        2         2 
+	   Disk (KB)            : 3369919     8388608   8388608 
+	   GPUs                 :                             0 
+	   IoHeavy              :                             0 
+	   Memory (MB)          :     299        4096      4096 
+	   TimeExecute (s)      :    4780                       
+	   TimeSlotBusy (s)     :    4781                       
+...

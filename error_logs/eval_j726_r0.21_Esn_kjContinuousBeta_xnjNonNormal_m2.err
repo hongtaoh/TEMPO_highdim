@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m2_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m2_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m2_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m2.log
+2026-03-27 18:56:44,377 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m2
+2026-03-27 18:56:44,424 - INFO - Number of biomarkers: 100
+2026-03-27 19:02:26,081 - INFO - Iteration 1000/10000, Acceptance Ratio: 18.40%, Log Likelihood: -425526.5395, 
+2026-03-27 19:08:05,803 - INFO - Iteration 2000/10000, Acceptance Ratio: 11.45%, Log Likelihood: -424792.6171, 
+2026-03-27 19:13:28,129 - INFO - Iteration 3000/10000, Acceptance Ratio: 8.37%, Log Likelihood: -424686.2882, 
+2026-03-27 19:18:58,054 - INFO - Iteration 4000/10000, Acceptance Ratio: 6.78%, Log Likelihood: -424427.9513, 
+2026-03-27 19:24:34,657 - INFO - Iteration 5000/10000, Acceptance Ratio: 5.62%, Log Likelihood: -424320.5201, 
+2026-03-27 19:30:06,892 - INFO - Iteration 6000/10000, Acceptance Ratio: 4.95%, Log Likelihood: -424093.9697, 
+2026-03-27 19:35:14,943 - INFO - Iteration 7000/10000, Acceptance Ratio: 4.34%, Log Likelihood: -424035.8524, 
+2026-03-27 19:40:31,667 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.04%, Log Likelihood: -423970.5155, 
+2026-03-27 19:45:17,244 - INFO - Iteration 9000/10000, Acceptance Ratio: 3.66%, Log Likelihood: -423951.5196, 
+2026-03-27 19:50:29,476 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.35%, Log Likelihood: -423928.8662, 
+2026-03-27 19:50:39,877 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m2_results.json

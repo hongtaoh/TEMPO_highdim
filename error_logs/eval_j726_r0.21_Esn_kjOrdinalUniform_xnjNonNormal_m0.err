@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m0_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m0_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m0_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m0.log
+2026-03-27 18:56:47,501 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m0
+2026-03-27 18:56:47,527 - INFO - Number of biomarkers: 100
+2026-03-27 19:00:47,593 - INFO - Iteration 1000/10000, Acceptance Ratio: 24.40%, Log Likelihood: -435022.7243, 
+2026-03-27 19:05:09,332 - INFO - Iteration 2000/10000, Acceptance Ratio: 16.70%, Log Likelihood: -433621.0350, 
+2026-03-27 19:09:05,976 - INFO - Iteration 3000/10000, Acceptance Ratio: 12.43%, Log Likelihood: -432961.0035, 
+2026-03-27 19:12:55,562 - INFO - Iteration 4000/10000, Acceptance Ratio: 10.18%, Log Likelihood: -432757.7062, 
+2026-03-27 19:16:50,715 - INFO - Iteration 5000/10000, Acceptance Ratio: 8.44%, Log Likelihood: -432673.7721, 
+2026-03-27 19:20:52,172 - INFO - Iteration 6000/10000, Acceptance Ratio: 7.57%, Log Likelihood: -432516.2373, 
+2026-03-27 19:24:51,595 - INFO - Iteration 7000/10000, Acceptance Ratio: 6.77%, Log Likelihood: -432221.3681, 
+2026-03-27 19:28:49,263 - INFO - Iteration 8000/10000, Acceptance Ratio: 6.01%, Log Likelihood: -432184.8166, 
+2026-03-27 19:32:20,522 - INFO - Iteration 9000/10000, Acceptance Ratio: 5.34%, Log Likelihood: -432184.8166, 
+2026-03-27 19:36:38,198 - INFO - Iteration 10000/10000, Acceptance Ratio: 4.89%, Log Likelihood: -432106.8315, 
+2026-03-27 19:36:44,394 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m0_results.json

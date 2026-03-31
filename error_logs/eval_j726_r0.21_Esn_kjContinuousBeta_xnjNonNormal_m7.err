@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m7_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m7_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m7_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m7.log
+2026-03-27 18:56:50,836 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m7
+2026-03-27 18:56:50,960 - INFO - Number of biomarkers: 100
+2026-03-27 19:04:28,846 - INFO - Iteration 1000/10000, Acceptance Ratio: 18.30%, Log Likelihood: -435259.2632, 
+2026-03-27 19:11:12,223 - INFO - Iteration 2000/10000, Acceptance Ratio: 13.00%, Log Likelihood: -433955.0061, 
+2026-03-27 19:16:28,909 - INFO - Iteration 3000/10000, Acceptance Ratio: 9.67%, Log Likelihood: -433792.8141, 
+2026-03-27 19:23:33,393 - INFO - Iteration 4000/10000, Acceptance Ratio: 7.45%, Log Likelihood: -433755.6890, 
+2026-03-27 19:30:25,098 - INFO - Iteration 5000/10000, Acceptance Ratio: 6.08%, Log Likelihood: -433719.8896, 
+2026-03-27 19:36:25,647 - INFO - Iteration 6000/10000, Acceptance Ratio: 5.38%, Log Likelihood: -433409.5279, 
+2026-03-27 19:43:17,587 - INFO - Iteration 7000/10000, Acceptance Ratio: 4.79%, Log Likelihood: -433325.3940, 
+2026-03-27 19:49:51,926 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.42%, Log Likelihood: -433189.6898, 
+2026-03-27 19:55:11,062 - INFO - Iteration 9000/10000, Acceptance Ratio: 3.93%, Log Likelihood: -433189.6898, 
+2026-03-27 20:01:53,327 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.56%, Log Likelihood: -433160.9851, 
+2026-03-27 20:02:06,283 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m7_results.json

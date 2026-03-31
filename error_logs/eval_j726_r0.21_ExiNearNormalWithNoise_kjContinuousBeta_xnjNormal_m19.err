@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_xnjNormal_m19_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_xnjNormal_m19_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_xnjNormal_m19_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_xnjNormal_m19.log
+2026-03-27 19:00:15,680 - INFO - Running conjugate priors for file: j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_xnjNormal_m19
+2026-03-27 19:00:15,727 - INFO - Number of biomarkers: 100
+2026-03-27 19:06:11,035 - INFO - Iteration 1000/10000, Acceptance Ratio: 21.90%, Log Likelihood: -387634.7546, 
+2026-03-27 19:11:37,899 - INFO - Iteration 2000/10000, Acceptance Ratio: 14.35%, Log Likelihood: -386561.2307, 
+2026-03-27 19:17:11,678 - INFO - Iteration 3000/10000, Acceptance Ratio: 10.60%, Log Likelihood: -386336.6965, 
+2026-03-27 19:22:40,017 - INFO - Iteration 4000/10000, Acceptance Ratio: 8.15%, Log Likelihood: -386262.9603, 
+2026-03-27 19:28:16,967 - INFO - Iteration 5000/10000, Acceptance Ratio: 6.82%, Log Likelihood: -386203.7190, 
+2026-03-27 19:33:51,427 - INFO - Iteration 6000/10000, Acceptance Ratio: 5.82%, Log Likelihood: -386175.8706, 
+2026-03-27 19:39:27,870 - INFO - Iteration 7000/10000, Acceptance Ratio: 5.04%, Log Likelihood: -386119.2015, 
+2026-03-27 19:45:09,458 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.58%, Log Likelihood: -386026.4554, 
+2026-03-27 19:50:42,844 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.07%, Log Likelihood: -386026.4554, 
+2026-03-27 19:56:08,943 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.66%, Log Likelihood: -386026.4554, 
+2026-03-27 19:56:17,978 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_xnjNormal_m19_results.json

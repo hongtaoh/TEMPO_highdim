@@ -1,0 +1,91 @@
+000 (6000159.241.000) 2026-03-27 18:55:11 Job submitted from host: <128.105.68.112:9618?addrs=128.105.68.112-9618+[2607-f388-2200-100-eaeb-d3ff-fea3-4202]-9618&alias=ap2001.chtc.wisc.edu&noUDP&sock=schedd_9001_840b>
+...
+040 (6000159.241.000) 2026-03-27 19:04:49 Started transferring input files
+	Transferring to host: <128.105.69.230:9618?addrs=128.105.69.230-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-17bc]-9618&alias=e2613.chtc.wisc.edu&noUDP&sock=slot1_16_1963934_eb30_2934>
+...
+040 (6000159.241.000) 2026-03-27 19:04:49 Finished transferring input files
+...
+001 (6000159.241.000) 2026-03-27 19:04:49 Job executing on host: <128.105.69.230:9618?addrs=128.105.69.230-9618+[2607-f388-2200-100-eaeb-d3ff-fe40-17bc]-9618&alias=e2613.chtc.wisc.edu&noUDP&sock=startd_14544_8d81>
+	SlotName: slot1_16@e2613.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_1484025/scratch"
+	Cpus = 2
+	Disk = 8388608
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+006 (6000159.241.000) 2026-03-27 19:04:58 Image size of job updated: 956
+	1  -  MemoryUsage of job (MB)
+	956  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:09:59 Image size of job updated: 279056
+	273  -  MemoryUsage of job (MB)
+	279056  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:14:59 Image size of job updated: 279068
+	273  -  MemoryUsage of job (MB)
+	279068  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:20:01 Image size of job updated: 279088
+	273  -  MemoryUsage of job (MB)
+	279088  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:25:01 Image size of job updated: 279172
+	273  -  MemoryUsage of job (MB)
+	279172  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:30:02 Image size of job updated: 279832
+	274  -  MemoryUsage of job (MB)
+	279832  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:35:03 Image size of job updated: 281076
+	275  -  MemoryUsage of job (MB)
+	281076  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:40:03 Image size of job updated: 281732
+	276  -  MemoryUsage of job (MB)
+	281732  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:45:03 Image size of job updated: 283084
+	277  -  MemoryUsage of job (MB)
+	283084  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:50:04 Image size of job updated: 283744
+	278  -  MemoryUsage of job (MB)
+	283744  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 19:55:05 Image size of job updated: 284972
+	279  -  MemoryUsage of job (MB)
+	284972  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 20:00:05 Image size of job updated: 313744
+	307  -  MemoryUsage of job (MB)
+	313744  -  ResidentSetSize of job (KB)
+...
+006 (6000159.241.000) 2026-03-27 20:05:05 Image size of job updated: 350088
+	307  -  MemoryUsage of job (MB)
+	313744  -  ResidentSetSize of job (KB)
+...
+040 (6000159.241.000) 2026-03-27 20:28:38 Started transferring output files
+...
+040 (6000159.241.000) 2026-03-27 20:28:38 Finished transferring output files
+...
+005 (6000159.241.000) 2026-03-27 20:28:41 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 01:21:32, Sys 0 00:00:51  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 01:21:32, Sys 0 00:00:51  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	6762  -  Run Bytes Sent By Job
+	8627797  -  Run Bytes Received By Job
+	6762  -  Total Bytes Sent By Job
+	8627797  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       1.07        2         2 
+	   Disk (KB)            : 3369918     8388608   8388608 
+	   GPUs                 :                             0 
+	   IoHeavy              :                             0 
+	   Memory (MB)          :     307        4096      4096 
+	   TimeExecute (s)      :    5029                       
+	   TimeSlotBusy (s)     :    5030                       
+...

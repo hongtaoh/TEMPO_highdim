@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m3_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m3_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m3_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m3.log
+2026-03-27 18:56:46,591 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m3
+2026-03-27 18:56:46,621 - INFO - Number of biomarkers: 100
+2026-03-27 19:01:43,137 - INFO - Iteration 1000/10000, Acceptance Ratio: 18.40%, Log Likelihood: -445809.7836, 
+2026-03-27 19:06:43,871 - INFO - Iteration 2000/10000, Acceptance Ratio: 10.45%, Log Likelihood: -445450.3118, 
+2026-03-27 19:11:36,549 - INFO - Iteration 3000/10000, Acceptance Ratio: 7.50%, Log Likelihood: -445283.2101, 
+2026-03-27 19:16:41,573 - INFO - Iteration 4000/10000, Acceptance Ratio: 6.42%, Log Likelihood: -444763.1349, 
+2026-03-27 19:21:41,700 - INFO - Iteration 5000/10000, Acceptance Ratio: 5.44%, Log Likelihood: -444621.2687, 
+2026-03-27 19:25:37,325 - INFO - Iteration 6000/10000, Acceptance Ratio: 4.97%, Log Likelihood: -444414.1237, 
+2026-03-27 19:29:49,609 - INFO - Iteration 7000/10000, Acceptance Ratio: 4.29%, Log Likelihood: -444403.6677, 
+2026-03-27 19:34:46,366 - INFO - Iteration 8000/10000, Acceptance Ratio: 3.75%, Log Likelihood: -444403.6677, 
+2026-03-27 19:38:55,910 - INFO - Iteration 9000/10000, Acceptance Ratio: 3.47%, Log Likelihood: -444133.1387, 
+2026-03-27 19:42:39,441 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.12%, Log Likelihood: -444133.1387, 
+2026-03-27 19:42:43,245 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m3_results.json

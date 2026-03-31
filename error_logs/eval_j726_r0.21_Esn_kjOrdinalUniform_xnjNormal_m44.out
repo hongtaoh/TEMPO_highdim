@@ -1,0 +1,35 @@
+run_mlhc.sh started at Fri Mar 27 19:19:18 CDT 2026
+Running in directory: /var/lib/condor/execute/slot1/dir_2183316/scratch
+Running with arguments: j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m44
+Created logs directory at /var/lib/condor/execute/slot1/dir_2183316/scratch/logs
+Extracting environment from /staging/hhao9/env.tar.gz...
+Using extracted environment at .conda_env/bin/python
+=== ENVIRONMENT VALIDATION ===
+Python path: .conda_env/bin/python
+Python version: Python 3.11.14
+📦 Extracting /staging/hhao9/chil_highdim_data.tar.gz...
+=== STARTING MAIN SCRIPT ===
+Current working directory: /var/lib/condor/execute/slot1/dir_2183316/scratch
+Processing with j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m44
+Loaded config:
+order with highest ll:  [ 19  82  38  20  61  66  94  48  36  73  43  17  76  14  13  51  78  18
+  53  30   9  44  59  25  77  40  96  22  47  87  28  72  11  90  32  15
+  89  33  21  62  71  41   8  37  45   5  16  70  55   2  91   7  99  97
+  65  58  79  68  39  52  49  84  27  81  35  75  54   1  26  34  23  57
+  93   3  83  64   4  80  60  12  92  46  98  85  31  95  74  67  24  56
+  86  88   6  10  29  42  69  50  63 100]
+true order indices:  [ 26  75   6  29  80  59  68  50  42  67  46  21  69  22  12  70  86  23
+  53  41  17  47  48  33  74  92  85  30  37  91  34  56  18  89   2   4
+  81  15  28  31  64  45  14  43  65  10  25  62  99  13  83  16  93  87
+  58  88  72  96  44   7  60  76   5  73  39  82  52   1  24  40  36  54
+  90   9  97  11   8  71  55  19  94  98 100  77  32  84  66  61  35  27
+  78  79   3  20  38  49  63  51  57  95]
+Results saved to algo_results/debm/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m44_results.json
+[debm], MAE: 6.84, Kendall's Tau: 0.508
+Results saved to algo_results/debm_gmm/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m44_results.json
+[debm_gmm], MAE: 10.72, Kendall's Tau: 0.543
+Results saved to algo_results/ucl_gmm/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m44_results.json
+[ucl_gmm], MAE: 17.53, Kendall's Tau: 0.609
+Results saved to algo_results/ucl_kde/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m44_results.json
+[ucl_kde], MAE: 38.58, Kendall's Tau: -0.109
+✅ Script completed at Fri Mar 27 20:46:52 CDT 2026

@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m16_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m16_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m16_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m16.log
+2026-03-27 18:57:24,619 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m16
+2026-03-27 18:57:24,670 - INFO - Number of biomarkers: 100
+2026-03-27 19:03:07,665 - INFO - Iteration 1000/10000, Acceptance Ratio: 19.90%, Log Likelihood: -432238.8849, 
+2026-03-27 19:08:24,483 - INFO - Iteration 2000/10000, Acceptance Ratio: 14.40%, Log Likelihood: -430649.6755, 
+2026-03-27 19:13:21,072 - INFO - Iteration 3000/10000, Acceptance Ratio: 11.43%, Log Likelihood: -429979.7300, 
+2026-03-27 19:18:29,142 - INFO - Iteration 4000/10000, Acceptance Ratio: 9.15%, Log Likelihood: -429786.6577, 
+2026-03-27 19:24:01,886 - INFO - Iteration 5000/10000, Acceptance Ratio: 7.88%, Log Likelihood: -429537.8411, 
+2026-03-27 19:29:40,667 - INFO - Iteration 6000/10000, Acceptance Ratio: 6.87%, Log Likelihood: -429450.1174, 
+2026-03-27 19:35:09,128 - INFO - Iteration 7000/10000, Acceptance Ratio: 6.07%, Log Likelihood: -429408.5551, 
+2026-03-27 19:40:44,084 - INFO - Iteration 8000/10000, Acceptance Ratio: 5.38%, Log Likelihood: -429400.6785, 
+2026-03-27 19:46:29,569 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.87%, Log Likelihood: -429355.5152, 
+2026-03-27 19:52:09,610 - INFO - Iteration 10000/10000, Acceptance Ratio: 4.45%, Log Likelihood: -429318.2167, 
+2026-03-27 19:52:21,180 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m16_results.json

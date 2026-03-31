@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m30_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m30_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m30_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m30.log
+2026-03-27 19:11:21,695 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m30
+2026-03-27 19:11:21,926 - INFO - Number of biomarkers: 100
+2026-03-27 19:18:15,180 - INFO - Iteration 1000/10000, Acceptance Ratio: 20.40%, Log Likelihood: -430103.2921, 
+2026-03-27 19:24:54,151 - INFO - Iteration 2000/10000, Acceptance Ratio: 13.00%, Log Likelihood: -428849.8124, 
+2026-03-27 19:32:24,491 - INFO - Iteration 3000/10000, Acceptance Ratio: 9.60%, Log Likelihood: -428444.6058, 
+2026-03-27 19:39:31,351 - INFO - Iteration 4000/10000, Acceptance Ratio: 8.15%, Log Likelihood: -428167.1325, 
+2026-03-27 19:46:15,558 - INFO - Iteration 5000/10000, Acceptance Ratio: 6.78%, Log Likelihood: -428054.1298, 
+2026-03-27 19:52:59,515 - INFO - Iteration 6000/10000, Acceptance Ratio: 5.97%, Log Likelihood: -427901.8701, 
+2026-03-27 20:00:24,368 - INFO - Iteration 7000/10000, Acceptance Ratio: 5.27%, Log Likelihood: -427766.6298, 
+2026-03-27 20:07:48,494 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.70%, Log Likelihood: -427732.3045, 
+2026-03-27 20:14:18,798 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.22%, Log Likelihood: -427714.3692, 
+2026-03-27 20:21:16,124 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.80%, Log Likelihood: -427714.3692, 
+2026-03-27 20:21:31,335 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m30_results.json

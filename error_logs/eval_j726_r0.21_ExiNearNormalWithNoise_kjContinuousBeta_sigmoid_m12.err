@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_sigmoid_m12_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_sigmoid_m12_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_sigmoid_m12_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_sigmoid_m12.log
+2026-03-27 18:59:16,724 - INFO - Running conjugate priors for file: j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_sigmoid_m12
+2026-03-27 18:59:16,764 - INFO - Number of biomarkers: 100
+2026-03-27 19:04:56,834 - INFO - Iteration 1000/10000, Acceptance Ratio: 17.20%, Log Likelihood: -417946.5194, 
+2026-03-27 19:10:25,752 - INFO - Iteration 2000/10000, Acceptance Ratio: 10.10%, Log Likelihood: -417627.7788, 
+2026-03-27 19:16:00,370 - INFO - Iteration 3000/10000, Acceptance Ratio: 7.00%, Log Likelihood: -417563.7406, 
+2026-03-27 19:21:28,704 - INFO - Iteration 4000/10000, Acceptance Ratio: 5.55%, Log Likelihood: -417357.9138, 
+2026-03-27 19:26:49,030 - INFO - Iteration 5000/10000, Acceptance Ratio: 5.04%, Log Likelihood: -417194.0638, 
+2026-03-27 19:32:02,251 - INFO - Iteration 6000/10000, Acceptance Ratio: 4.37%, Log Likelihood: -417140.0235, 
+2026-03-27 19:37:14,642 - INFO - Iteration 7000/10000, Acceptance Ratio: 3.81%, Log Likelihood: -417115.6434, 
+2026-03-27 19:42:19,740 - INFO - Iteration 8000/10000, Acceptance Ratio: 3.40%, Log Likelihood: -417106.8049, 
+2026-03-27 19:47:14,812 - INFO - Iteration 9000/10000, Acceptance Ratio: 3.08%, Log Likelihood: -417085.5059, 
+2026-03-27 19:52:19,530 - INFO - Iteration 10000/10000, Acceptance Ratio: 2.84%, Log Likelihood: -416942.0640, 
+2026-03-27 19:52:29,864 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_ExiNearNormalWithNoise_kjContinuousBeta_sigmoid_m12_results.json

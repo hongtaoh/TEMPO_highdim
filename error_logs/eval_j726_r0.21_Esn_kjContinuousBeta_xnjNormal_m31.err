@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m31_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m31_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m31_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m31.log
+2026-03-27 19:14:01,991 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m31
+2026-03-27 19:14:02,042 - INFO - Number of biomarkers: 100
+2026-03-27 19:19:45,120 - INFO - Iteration 1000/10000, Acceptance Ratio: 19.90%, Log Likelihood: -395971.4780, 
+2026-03-27 19:25:13,932 - INFO - Iteration 2000/10000, Acceptance Ratio: 13.70%, Log Likelihood: -394095.8987, 
+2026-03-27 19:30:14,032 - INFO - Iteration 3000/10000, Acceptance Ratio: 10.03%, Log Likelihood: -393249.7507, 
+2026-03-27 19:35:25,167 - INFO - Iteration 4000/10000, Acceptance Ratio: 8.35%, Log Likelihood: -392898.2517, 
+2026-03-27 19:41:01,456 - INFO - Iteration 5000/10000, Acceptance Ratio: 7.08%, Log Likelihood: -392461.3291, 
+2026-03-27 19:46:30,748 - INFO - Iteration 6000/10000, Acceptance Ratio: 5.90%, Log Likelihood: -392461.3291, 
+2026-03-27 19:51:50,698 - INFO - Iteration 7000/10000, Acceptance Ratio: 5.10%, Log Likelihood: -392423.4157, 
+2026-03-27 19:57:17,006 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.69%, Log Likelihood: -392102.3119, 
+2026-03-27 20:02:39,829 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.53%, Log Likelihood: -391868.6989, 
+2026-03-27 20:08:12,255 - INFO - Iteration 10000/10000, Acceptance Ratio: 4.20%, Log Likelihood: -391812.7784, 
+2026-03-27 20:08:24,023 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m31_results.json

@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m5_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m5_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m5_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m5.log
+2026-03-27 18:57:07,436 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m5
+2026-03-27 18:57:07,494 - INFO - Number of biomarkers: 100
+2026-03-27 19:03:50,144 - INFO - Iteration 1000/10000, Acceptance Ratio: 21.50%, Log Likelihood: -439356.0359, 
+2026-03-27 19:10:05,793 - INFO - Iteration 2000/10000, Acceptance Ratio: 12.60%, Log Likelihood: -438817.9317, 
+2026-03-27 19:15:50,987 - INFO - Iteration 3000/10000, Acceptance Ratio: 9.00%, Log Likelihood: -438695.1974, 
+2026-03-27 19:22:03,587 - INFO - Iteration 4000/10000, Acceptance Ratio: 7.08%, Log Likelihood: -438640.6777, 
+2026-03-27 19:28:15,191 - INFO - Iteration 5000/10000, Acceptance Ratio: 5.70%, Log Likelihood: -438609.4504, 
+2026-03-27 19:34:40,581 - INFO - Iteration 6000/10000, Acceptance Ratio: 4.90%, Log Likelihood: -438568.8025, 
+2026-03-27 19:41:04,478 - INFO - Iteration 7000/10000, Acceptance Ratio: 4.26%, Log Likelihood: -438553.4229, 
+2026-03-27 19:47:26,233 - INFO - Iteration 8000/10000, Acceptance Ratio: 3.73%, Log Likelihood: -438553.4229, 
+2026-03-27 19:53:41,552 - INFO - Iteration 9000/10000, Acceptance Ratio: 3.37%, Log Likelihood: -438505.9357, 
+2026-03-27 20:00:10,232 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.07%, Log Likelihood: -438473.3967, 
+2026-03-27 20:00:23,051 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m5_results.json

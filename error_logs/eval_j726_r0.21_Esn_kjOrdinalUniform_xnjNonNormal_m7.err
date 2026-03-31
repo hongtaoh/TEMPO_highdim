@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m7_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m7_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m7_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m7.log
+2026-03-27 18:57:39,484 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m7
+2026-03-27 18:57:39,534 - INFO - Number of biomarkers: 100
+2026-03-27 19:03:24,208 - INFO - Iteration 1000/10000, Acceptance Ratio: 23.30%, Log Likelihood: -440570.6768, 
+2026-03-27 19:08:45,530 - INFO - Iteration 2000/10000, Acceptance Ratio: 15.05%, Log Likelihood: -439683.5843, 
+2026-03-27 19:14:02,916 - INFO - Iteration 3000/10000, Acceptance Ratio: 11.23%, Log Likelihood: -439407.6272, 
+2026-03-27 19:19:24,875 - INFO - Iteration 4000/10000, Acceptance Ratio: 8.65%, Log Likelihood: -439391.9511, 
+2026-03-27 19:24:38,171 - INFO - Iteration 5000/10000, Acceptance Ratio: 7.22%, Log Likelihood: -439331.9072, 
+2026-03-27 19:29:49,873 - INFO - Iteration 6000/10000, Acceptance Ratio: 6.30%, Log Likelihood: -439258.9406, 
+2026-03-27 19:35:08,640 - INFO - Iteration 7000/10000, Acceptance Ratio: 5.40%, Log Likelihood: -439258.9406, 
+2026-03-27 19:40:29,755 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.81%, Log Likelihood: -439243.4265, 
+2026-03-27 19:45:46,854 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.42%, Log Likelihood: -439202.3649, 
+2026-03-27 19:50:44,463 - INFO - Iteration 10000/10000, Acceptance Ratio: 4.02%, Log Likelihood: -439193.7602, 
+2026-03-27 19:50:54,233 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m7_results.json

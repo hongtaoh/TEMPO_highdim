@@ -1,0 +1,99 @@
+000 (6000159.021.000) 2026-03-27 18:55:11 Job submitted from host: <128.105.68.112:9618?addrs=128.105.68.112-9618+[2607-f388-2200-100-eaeb-d3ff-fea3-4202]-9618&alias=ap2001.chtc.wisc.edu&noUDP&sock=schedd_9001_840b>
+...
+040 (6000159.021.000) 2026-03-27 18:55:41 Started transferring input files
+	Transferring to host: <128.105.68.48:9618?addrs=128.105.68.48-9618+[2607-f388-2200-100-3680-dff-fe2e-8420]-9618&alias=e2478.chtc.wisc.edu&noUDP&sock=slot1_35_2535867_74e9_10541>
+...
+040 (6000159.021.000) 2026-03-27 18:55:41 Finished transferring input files
+...
+001 (6000159.021.000) 2026-03-27 18:55:46 Job executing on host: <128.105.68.48:9618?addrs=128.105.68.48-9618+[2607-f388-2200-100-3680-dff-fe2e-8420]-9618&alias=e2478.chtc.wisc.edu&noUDP&sock=startd_11568_43a8>
+	SlotName: slot1_35@e2478.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_3228468/scratch"
+	Cpus = 2
+	Disk = 8388608
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+006 (6000159.021.000) 2026-03-27 18:55:55 Image size of job updated: 956
+	1  -  MemoryUsage of job (MB)
+	956  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:00:56 Image size of job updated: 268884
+	263  -  MemoryUsage of job (MB)
+	268884  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:05:56 Image size of job updated: 268896
+	263  -  MemoryUsage of job (MB)
+	268896  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:10:56 Image size of job updated: 268916
+	263  -  MemoryUsage of job (MB)
+	268916  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:15:57 Image size of job updated: 269540
+	264  -  MemoryUsage of job (MB)
+	269540  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:20:58 Image size of job updated: 270196
+	264  -  MemoryUsage of job (MB)
+	270196  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:25:58 Image size of job updated: 271428
+	266  -  MemoryUsage of job (MB)
+	271428  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:30:58 Image size of job updated: 272088
+	266  -  MemoryUsage of job (MB)
+	272088  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:35:59 Image size of job updated: 273320
+	267  -  MemoryUsage of job (MB)
+	273320  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:41:00 Image size of job updated: 274548
+	269  -  MemoryUsage of job (MB)
+	274548  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:46:00 Image size of job updated: 275200
+	269  -  MemoryUsage of job (MB)
+	275200  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:51:00 Image size of job updated: 276432
+	270  -  MemoryUsage of job (MB)
+	276432  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 19:56:00 Image size of job updated: 326772
+	320  -  MemoryUsage of job (MB)
+	326772  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 20:01:00 Image size of job updated: 341080
+	320  -  MemoryUsage of job (MB)
+	326772  -  ResidentSetSize of job (KB)
+...
+006 (6000159.021.000) 2026-03-27 20:25:05 Image size of job updated: 372752
+	320  -  MemoryUsage of job (MB)
+	326772  -  ResidentSetSize of job (KB)
+...
+040 (6000159.021.000) 2026-03-27 20:25:05 Started transferring output files
+...
+040 (6000159.021.000) 2026-03-27 20:25:05 Finished transferring output files
+...
+005 (6000159.021.000) 2026-03-27 20:25:09 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 01:25:51, Sys 0 00:00:21  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 01:25:51, Sys 0 00:00:21  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	6550  -  Run Bytes Sent By Job
+	8627797  -  Run Bytes Received By Job
+	6550  -  Total Bytes Sent By Job
+	8627797  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       0.96        2         2 
+	   Disk (KB)            : 3369919     8388608   8388608 
+	   GPUs                 :                             0 
+	   IoHeavy              :                             0 
+	   Memory (MB)          :     320        4096      4096 
+	   TimeExecute (s)      :    5359                       
+	   TimeSlotBusy (s)     :    5365                       
+...

@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m0_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m0_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m0_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m0.log
+2026-03-27 18:56:47,870 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m0
+2026-03-27 18:56:47,904 - INFO - Number of biomarkers: 100
+2026-03-27 19:01:47,762 - INFO - Iteration 1000/10000, Acceptance Ratio: 21.30%, Log Likelihood: -401321.5238, 
+2026-03-27 19:07:09,117 - INFO - Iteration 2000/10000, Acceptance Ratio: 14.90%, Log Likelihood: -399202.5647, 
+2026-03-27 19:11:55,854 - INFO - Iteration 3000/10000, Acceptance Ratio: 10.73%, Log Likelihood: -398739.3494, 
+2026-03-27 19:16:37,246 - INFO - Iteration 4000/10000, Acceptance Ratio: 8.12%, Log Likelihood: -398730.1705, 
+2026-03-27 19:21:39,770 - INFO - Iteration 5000/10000, Acceptance Ratio: 6.74%, Log Likelihood: -398569.2438, 
+2026-03-27 19:25:56,230 - INFO - Iteration 6000/10000, Acceptance Ratio: 5.62%, Log Likelihood: -398569.2438, 
+2026-03-27 19:31:14,206 - INFO - Iteration 7000/10000, Acceptance Ratio: 4.93%, Log Likelihood: -398495.5664, 
+2026-03-27 19:35:50,511 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.40%, Log Likelihood: -398429.7270, 
+2026-03-27 19:40:56,361 - INFO - Iteration 9000/10000, Acceptance Ratio: 3.97%, Log Likelihood: -398325.2299, 
+2026-03-27 19:45:31,960 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.57%, Log Likelihood: -398325.2299, 
+2026-03-27 19:45:41,603 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m0_results.json

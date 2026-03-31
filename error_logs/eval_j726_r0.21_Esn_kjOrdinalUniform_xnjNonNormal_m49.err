@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m49_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m49_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m49_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m49.log
+2026-03-27 19:24:43,155 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m49
+2026-03-27 19:24:43,222 - INFO - Number of biomarkers: 100
+2026-03-27 19:30:41,279 - INFO - Iteration 1000/10000, Acceptance Ratio: 20.30%, Log Likelihood: -432048.7538, 
+2026-03-27 19:36:28,464 - INFO - Iteration 2000/10000, Acceptance Ratio: 14.25%, Log Likelihood: -429814.6796, 
+2026-03-27 19:42:23,673 - INFO - Iteration 3000/10000, Acceptance Ratio: 10.67%, Log Likelihood: -429471.0738, 
+2026-03-27 19:48:12,625 - INFO - Iteration 4000/10000, Acceptance Ratio: 8.62%, Log Likelihood: -429263.4098, 
+2026-03-27 19:54:04,573 - INFO - Iteration 5000/10000, Acceptance Ratio: 7.42%, Log Likelihood: -429024.5151, 
+2026-03-27 19:59:53,505 - INFO - Iteration 6000/10000, Acceptance Ratio: 6.27%, Log Likelihood: -428991.1846, 
+2026-03-27 20:05:38,666 - INFO - Iteration 7000/10000, Acceptance Ratio: 5.60%, Log Likelihood: -428903.3083, 
+2026-03-27 20:11:45,346 - INFO - Iteration 8000/10000, Acceptance Ratio: 5.06%, Log Likelihood: -428835.7861, 
+2026-03-27 20:18:00,621 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.50%, Log Likelihood: -428835.7861, 
+2026-03-27 20:23:58,215 - INFO - Iteration 10000/10000, Acceptance Ratio: 4.09%, Log Likelihood: -428806.3008, 
+2026-03-27 20:24:10,108 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m49_results.json

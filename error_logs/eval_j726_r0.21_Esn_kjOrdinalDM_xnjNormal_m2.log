@@ -1,0 +1,115 @@
+000 (6000159.018.000) 2026-03-27 18:55:11 Job submitted from host: <128.105.68.112:9618?addrs=128.105.68.112-9618+[2607-f388-2200-100-eaeb-d3ff-fea3-4202]-9618&alias=ap2001.chtc.wisc.edu&noUDP&sock=schedd_9001_840b>
+...
+040 (6000159.018.000) 2026-03-27 18:55:45 Started transferring input files
+	Transferring to host: <128.105.69.144:9618?addrs=128.105.69.144-9618+[2607-f388-2200-100-1270-fdff-fe56-7714]-9618&alias=e4021.chtc.wisc.edu&noUDP&sock=slot1_57_597324_8b5b_7833>
+...
+040 (6000159.018.000) 2026-03-27 18:55:45 Finished transferring input files
+...
+001 (6000159.018.000) 2026-03-27 18:55:45 Job executing on host: <128.105.69.144:9618?addrs=128.105.69.144-9618+[2607-f388-2200-100-1270-fdff-fe56-7714]-9618&alias=e4021.chtc.wisc.edu&noUDP&sock=startd_14377_0130>
+	SlotName: slot1_57@e4021.chtc.wisc.edu
+	CondorScratchDir = "/var/lib/condor/execute/slot1/dir_2196849/scratch"
+	Cpus = 2
+	Disk = 8388608
+	GPUs = 0
+	IoHeavy = 0
+	Memory = 4096
+...
+006 (6000159.018.000) 2026-03-27 18:55:54 Image size of job updated: 960
+	1  -  MemoryUsage of job (MB)
+	960  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:00:55 Image size of job updated: 279068
+	273  -  MemoryUsage of job (MB)
+	279068  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:05:56 Image size of job updated: 279080
+	273  -  MemoryUsage of job (MB)
+	279080  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:10:56 Image size of job updated: 279100
+	273  -  MemoryUsage of job (MB)
+	279100  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:15:56 Image size of job updated: 279132
+	273  -  MemoryUsage of job (MB)
+	279132  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:20:57 Image size of job updated: 279212
+	273  -  MemoryUsage of job (MB)
+	279212  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:25:58 Image size of job updated: 280424
+	274  -  MemoryUsage of job (MB)
+	280424  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:30:58 Image size of job updated: 281076
+	275  -  MemoryUsage of job (MB)
+	281076  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:35:58 Image size of job updated: 281736
+	276  -  MemoryUsage of job (MB)
+	281736  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:40:58 Image size of job updated: 283020
+	277  -  MemoryUsage of job (MB)
+	283020  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:45:59 Image size of job updated: 283672
+	278  -  MemoryUsage of job (MB)
+	283672  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:51:00 Image size of job updated: 284896
+	279  -  MemoryUsage of job (MB)
+	284896  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 19:56:00 Image size of job updated: 301828
+	295  -  MemoryUsage of job (MB)
+	301828  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 20:01:00 Image size of job updated: 351880
+	295  -  MemoryUsage of job (MB)
+	301872  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 20:06:01 Image size of job updated: 351880
+	298  -  MemoryUsage of job (MB)
+	304868  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 20:11:02 Image size of job updated: 351880
+	298  -  MemoryUsage of job (MB)
+	304888  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 20:21:03 Image size of job updated: 351880
+	299  -  MemoryUsage of job (MB)
+	306064  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 20:26:04 Image size of job updated: 351880
+	338  -  MemoryUsage of job (MB)
+	345264  -  ResidentSetSize of job (KB)
+...
+006 (6000159.018.000) 2026-03-27 20:27:40 Image size of job updated: 359016
+	338  -  MemoryUsage of job (MB)
+	345264  -  ResidentSetSize of job (KB)
+...
+040 (6000159.018.000) 2026-03-27 20:27:40 Started transferring output files
+...
+040 (6000159.018.000) 2026-03-27 20:27:40 Finished transferring output files
+...
+005 (6000159.018.000) 2026-03-27 20:27:42 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 01:23:19, Sys 0 00:00:17  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 01:23:19, Sys 0 00:00:17  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	6446  -  Run Bytes Sent By Job
+	8627797  -  Run Bytes Received By Job
+	6446  -  Total Bytes Sent By Job
+	8627797  -  Total Bytes Received By Job
+	Partitionable Resources :      Usage  Request Allocated 
+	   Cpus                 :       0.94        2         2 
+	   Disk (KB)            : 3511400     8388608   8388608 
+	   GPUs                 :                             0 
+	   IoHeavy              :                             0 
+	   Memory (MB)          :     338        4096      4096 
+	   TimeExecute (s)      :    5515                       
+	   TimeSlotBusy (s)     :    5515                       
+...

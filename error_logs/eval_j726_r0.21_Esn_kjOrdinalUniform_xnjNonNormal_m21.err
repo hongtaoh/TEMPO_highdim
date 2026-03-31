@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m21_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m21_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m21_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m21.log
+2026-03-27 19:00:31,927 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m21
+2026-03-27 19:00:31,966 - INFO - Number of biomarkers: 100
+2026-03-27 19:06:07,838 - INFO - Iteration 1000/10000, Acceptance Ratio: 19.30%, Log Likelihood: -461474.6364, 
+2026-03-27 19:11:10,193 - INFO - Iteration 2000/10000, Acceptance Ratio: 14.50%, Log Likelihood: -458946.6919, 
+2026-03-27 19:16:13,434 - INFO - Iteration 3000/10000, Acceptance Ratio: 11.10%, Log Likelihood: -458544.3193, 
+2026-03-27 19:21:21,744 - INFO - Iteration 4000/10000, Acceptance Ratio: 9.00%, Log Likelihood: -458236.2686, 
+2026-03-27 19:26:24,640 - INFO - Iteration 5000/10000, Acceptance Ratio: 7.82%, Log Likelihood: -458052.6040, 
+2026-03-27 19:31:18,516 - INFO - Iteration 6000/10000, Acceptance Ratio: 6.97%, Log Likelihood: -457920.0310, 
+2026-03-27 19:36:37,238 - INFO - Iteration 7000/10000, Acceptance Ratio: 6.14%, Log Likelihood: -457861.6852, 
+2026-03-27 19:42:06,528 - INFO - Iteration 8000/10000, Acceptance Ratio: 5.40%, Log Likelihood: -457859.3293, 
+2026-03-27 19:47:38,998 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.89%, Log Likelihood: -457818.7423, 
+2026-03-27 19:52:46,520 - INFO - Iteration 10000/10000, Acceptance Ratio: 4.48%, Log Likelihood: -457762.2911, 
+2026-03-27 19:52:55,978 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNonNormal_m21_results.json

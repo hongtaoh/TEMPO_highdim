@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m32_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m32_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m32_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m32.log
+2026-03-27 19:11:56,819 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m32
+2026-03-27 19:11:56,861 - INFO - Number of biomarkers: 100
+2026-03-27 19:19:11,981 - INFO - Iteration 1000/10000, Acceptance Ratio: 24.30%, Log Likelihood: -428104.4170, 
+2026-03-27 19:25:04,695 - INFO - Iteration 2000/10000, Acceptance Ratio: 17.70%, Log Likelihood: -425640.1607, 
+2026-03-27 19:30:41,515 - INFO - Iteration 3000/10000, Acceptance Ratio: 12.97%, Log Likelihood: -425120.4684, 
+2026-03-27 19:36:30,202 - INFO - Iteration 4000/10000, Acceptance Ratio: 10.28%, Log Likelihood: -424904.7598, 
+2026-03-27 19:41:58,397 - INFO - Iteration 5000/10000, Acceptance Ratio: 8.54%, Log Likelihood: -424749.0554, 
+2026-03-27 19:46:49,434 - INFO - Iteration 6000/10000, Acceptance Ratio: 7.22%, Log Likelihood: -424700.7763, 
+2026-03-27 19:52:02,856 - INFO - Iteration 7000/10000, Acceptance Ratio: 6.31%, Log Likelihood: -424656.9086, 
+2026-03-27 19:57:17,295 - INFO - Iteration 8000/10000, Acceptance Ratio: 5.64%, Log Likelihood: -424623.3650, 
+2026-03-27 20:02:27,287 - INFO - Iteration 9000/10000, Acceptance Ratio: 5.13%, Log Likelihood: -424522.6843, 
+2026-03-27 20:08:02,971 - INFO - Iteration 10000/10000, Acceptance Ratio: 4.70%, Log Likelihood: -424493.0630, 
+2026-03-27 20:08:14,174 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m32_results.json

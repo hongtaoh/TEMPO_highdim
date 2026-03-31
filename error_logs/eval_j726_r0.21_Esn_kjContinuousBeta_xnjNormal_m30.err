@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m30_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m30_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m30_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m30.log
+2026-03-27 19:12:25,066 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m30
+2026-03-27 19:12:25,112 - INFO - Number of biomarkers: 100
+2026-03-27 19:17:02,688 - INFO - Iteration 1000/10000, Acceptance Ratio: 22.50%, Log Likelihood: -401391.9277, 
+2026-03-27 19:21:46,591 - INFO - Iteration 2000/10000, Acceptance Ratio: 13.60%, Log Likelihood: -400693.2277, 
+2026-03-27 19:27:08,910 - INFO - Iteration 3000/10000, Acceptance Ratio: 9.80%, Log Likelihood: -400268.0307, 
+2026-03-27 19:32:34,353 - INFO - Iteration 4000/10000, Acceptance Ratio: 7.50%, Log Likelihood: -400051.7251, 
+2026-03-27 19:37:00,516 - INFO - Iteration 5000/10000, Acceptance Ratio: 6.62%, Log Likelihood: -399789.3145, 
+2026-03-27 19:42:03,653 - INFO - Iteration 6000/10000, Acceptance Ratio: 5.70%, Log Likelihood: -399715.0091, 
+2026-03-27 19:46:42,780 - INFO - Iteration 7000/10000, Acceptance Ratio: 4.93%, Log Likelihood: -399700.2454, 
+2026-03-27 19:51:31,460 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.44%, Log Likelihood: -399535.1859, 
+2026-03-27 19:56:59,888 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.01%, Log Likelihood: -399494.9328, 
+2026-03-27 20:02:13,618 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.76%, Log Likelihood: -399357.9036, 
+2026-03-27 20:02:20,258 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNormal_m30_results.json

@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m46_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m46_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m46_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m46.log
+2026-03-27 19:22:33,885 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m46
+2026-03-27 19:22:33,930 - INFO - Number of biomarkers: 100
+2026-03-27 19:27:28,550 - INFO - Iteration 1000/10000, Acceptance Ratio: 24.30%, Log Likelihood: -401227.4315, 
+2026-03-27 19:32:02,250 - INFO - Iteration 2000/10000, Acceptance Ratio: 17.85%, Log Likelihood: -397262.7205, 
+2026-03-27 19:36:12,614 - INFO - Iteration 3000/10000, Acceptance Ratio: 13.70%, Log Likelihood: -396350.4625, 
+2026-03-27 19:40:46,445 - INFO - Iteration 4000/10000, Acceptance Ratio: 11.07%, Log Likelihood: -395995.5210, 
+2026-03-27 19:45:08,351 - INFO - Iteration 5000/10000, Acceptance Ratio: 9.16%, Log Likelihood: -395815.6957, 
+2026-03-27 19:49:22,770 - INFO - Iteration 6000/10000, Acceptance Ratio: 7.93%, Log Likelihood: -395537.3467, 
+2026-03-27 19:53:48,845 - INFO - Iteration 7000/10000, Acceptance Ratio: 7.07%, Log Likelihood: -395311.8606, 
+2026-03-27 19:58:45,139 - INFO - Iteration 8000/10000, Acceptance Ratio: 6.38%, Log Likelihood: -395159.4992, 
+2026-03-27 20:02:34,693 - INFO - Iteration 9000/10000, Acceptance Ratio: 5.67%, Log Likelihood: -395159.4992, 
+2026-03-27 20:06:36,026 - INFO - Iteration 10000/10000, Acceptance Ratio: 5.10%, Log Likelihood: -395159.4992, 
+2026-03-27 20:06:44,810 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjOrdinalUniform_xnjNormal_m46_results.json

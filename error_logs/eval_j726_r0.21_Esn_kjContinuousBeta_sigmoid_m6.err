@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_sigmoid_m6_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_sigmoid_m6_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_sigmoid_m6_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_sigmoid_m6.log
+2026-03-27 18:56:46,671 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_sigmoid_m6
+2026-03-27 18:56:46,703 - INFO - Number of biomarkers: 100
+2026-03-27 19:02:10,143 - INFO - Iteration 1000/10000, Acceptance Ratio: 18.70%, Log Likelihood: -399374.8769, 
+2026-03-27 19:07:07,645 - INFO - Iteration 2000/10000, Acceptance Ratio: 12.75%, Log Likelihood: -398428.0130, 
+2026-03-27 19:11:54,480 - INFO - Iteration 3000/10000, Acceptance Ratio: 10.07%, Log Likelihood: -397857.5982, 
+2026-03-27 19:17:00,159 - INFO - Iteration 4000/10000, Acceptance Ratio: 7.97%, Log Likelihood: -397626.6180, 
+2026-03-27 19:22:26,570 - INFO - Iteration 5000/10000, Acceptance Ratio: 6.48%, Log Likelihood: -397592.0953, 
+2026-03-27 19:27:06,145 - INFO - Iteration 6000/10000, Acceptance Ratio: 5.62%, Log Likelihood: -397559.0580, 
+2026-03-27 19:32:27,660 - INFO - Iteration 7000/10000, Acceptance Ratio: 4.94%, Log Likelihood: -397532.3480, 
+2026-03-27 19:37:31,822 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.33%, Log Likelihood: -397532.3480, 
+2026-03-27 19:41:53,597 - INFO - Iteration 9000/10000, Acceptance Ratio: 3.84%, Log Likelihood: -397532.3480, 
+2026-03-27 19:46:37,043 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.46%, Log Likelihood: -397532.3480, 
+2026-03-27 19:46:47,013 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_sigmoid_m6_results.json

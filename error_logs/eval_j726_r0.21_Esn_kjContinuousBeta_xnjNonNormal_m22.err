@@ -1,0 +1,17 @@
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/heatmaps/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m22_heatmap.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/traceplots/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m22_traceplot.png
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m22_results.json
+WARNING:root:File does not exist, skipping removal: algo_results/conjugate_priors/logs/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m22.log
+2026-03-27 19:00:26,280 - INFO - Running conjugate priors for file: j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m22
+2026-03-27 19:00:26,333 - INFO - Number of biomarkers: 100
+2026-03-27 19:05:02,689 - INFO - Iteration 1000/10000, Acceptance Ratio: 22.30%, Log Likelihood: -411480.7121, 
+2026-03-27 19:10:04,475 - INFO - Iteration 2000/10000, Acceptance Ratio: 15.30%, Log Likelihood: -410104.8809, 
+2026-03-27 19:15:08,588 - INFO - Iteration 3000/10000, Acceptance Ratio: 11.83%, Log Likelihood: -409618.5602, 
+2026-03-27 19:19:00,084 - INFO - Iteration 4000/10000, Acceptance Ratio: 9.20%, Log Likelihood: -409510.4015, 
+2026-03-27 19:23:50,278 - INFO - Iteration 5000/10000, Acceptance Ratio: 7.74%, Log Likelihood: -409428.9391, 
+2026-03-27 19:28:31,706 - INFO - Iteration 6000/10000, Acceptance Ratio: 6.55%, Log Likelihood: -409395.9435, 
+2026-03-27 19:32:55,972 - INFO - Iteration 7000/10000, Acceptance Ratio: 5.63%, Log Likelihood: -409390.1290, 
+2026-03-27 19:37:28,767 - INFO - Iteration 8000/10000, Acceptance Ratio: 4.92%, Log Likelihood: -409390.1290, 
+2026-03-27 19:42:13,758 - INFO - Iteration 9000/10000, Acceptance Ratio: 4.38%, Log Likelihood: -409390.1290, 
+2026-03-27 19:47:15,836 - INFO - Iteration 10000/10000, Acceptance Ratio: 3.94%, Log Likelihood: -409390.1290, 
+2026-03-27 19:47:27,204 - INFO - Results saved to algo_results/conjugate_priors/results/j726_r0.21_Esn_kjContinuousBeta_xnjNonNormal_m22_results.json
